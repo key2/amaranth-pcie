@@ -1,0 +1,24 @@
+[project]
+name = "amaranth-gowin-pcie-test"
+version = "0.1.0"
+description = "Gowin GW5AST PCIe Gen3 x4 DMA Loopback — Pure Amaranth Implementation"
+requires-python = ">=3.9"
+dependencies = [
+    "amaranth @ file:///${PROJECT_ROOT}/../../../amaranth",
+    "amaranth-pcie @ file:///${PROJECT_ROOT}/../..",
+    "amaranth-soc @ file:///${PROJECT_ROOT}/../../../amaranth-soc",
+    "amaranth-stream @ file:///${PROJECT_ROOT}/../../../amaranth-stream",
+    "amaranth-lib @ file:///${PROJECT_ROOT}/../../../lib",
+]
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+[tool.pdm]
+distribution = true
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
